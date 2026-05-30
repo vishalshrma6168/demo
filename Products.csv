@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,Price
+P101,Laptop,Electronics,55000
+P102,Mouse,Accessories,800
+P103,Keyboard,Accessories,1500
+P104,Monitor,Electronics,12000
+P105,Printer,Electronics,9000
+P106,Tablet,Electronics,25000
+P107,Headphones,Accessories,2000
+P108,Webcam,Accessories,3500
+P109,Smartphone,Electronics,30000
+P110,Speaker,Accessories,4000

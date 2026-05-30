@@ -1,0 +1,13 @@
+EmpID,Name,Gender,Department,Salary,JoiningDate
+101,Amit,Male,IT,50000,2023-01-01
+102,Ravi,Male,HR,45000,2023-02-15
+103,Neha,Female,IT,60000,2023-03-10
+104,Priya,Female,Finance,55000,2023-04-20
+105,Karan,Male,Sales,40000,2023-05-12
+106,Anjali,Female,HR,48000,2023-06-22
+107,Rohit,Male,IT,70000,2023-07-15
+108,Simran,Female,Finance,65000,2023-08-11
+109,Mohit,Male,Sales,42000,2023-09-17
+110,Pooja,Female,IT,75000,2023-10-05
+111,Arjun,Male,Marketing,52000,2023-11-08
+112,Kavya,Female,Marketing,58000,2023-12-01
